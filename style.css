@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+    background-color: #fff8dc;
+}
+
+h1 {
+    color: #080202;
+    font-style: italic;
+}
+
+.chessboard {
+    width: 480px;
+    height: 480px;
+    margin: auto;
+    border: 6px solid #4a0a5c;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+}
+
+.box {
+    width: 60px;
+    height: 60px;
+    font-size: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.white {
+    background-color: #fff8dc;
+}
+
+.green {
+    background-color: #4a0a5c;
+}
